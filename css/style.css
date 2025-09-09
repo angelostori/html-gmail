@@ -1,0 +1,56 @@
+.logo{
+    height: 64px;
+    vertical-align: middle;
+}
+
+.logo_text{
+    vertical-align: middle;
+    color: white;
+    font-size: 2rem;
+}
+
+body{
+    background-image: url(../img/background.jpg);
+    margin: 0;
+}
+.conteiner{
+    margin: auto;
+    width: 80%;
+}
+
+header{
+    padding-top: 1rem;
+}
+
+h1{
+    color: white;
+}
+
+#notification{
+    border-radius: 50%;
+    background-color: orange;
+    display: inline-block;
+    width: 2rem;
+    height: 2rem;
+    padding: 5px;
+    text-align: center;
+}
+
+.email{
+    border: 1px solid black;
+    background-color: lightgray;
+}
+
+.email_txt{
+    color: gray;
+}
+
+#bg_white{
+    background-color: white;
+}
+
+footer{
+    color: white;
+    text-align: center;
+    font-size: 1.1rem;
+}
